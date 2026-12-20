@@ -1,0 +1,78 @@
+body {
+  background-color: #f6f7fb;
+  min-height: 100vh;
+}
+
+
+.course-card {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.course-card .card-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.auth-card {
+  max-width: 420px;
+  margin: 60px auto;
+  border: none;
+  border-radius: 12px;
+}
+
+.footer {
+  padding: 20px 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* ---------- home hero (image left, text right) ---------- */
+.hero {
+  background: linear-gradient(135deg, #e6f6fa 0%, #f4f8ff 100%);
+  padding: 56px 0;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(31, 120, 150, 0.25);
+}
+
+.hero-badge {
+  background: #d6f0f6;
+  color: #0b6f86;
+  font-weight: 600;
+  padding: 0.5em 0.9em;
+  border-radius: 999px;
+}
+
+.hero-title {
+  color: #0f3d52;
+}
+
+.hero-lead {
+  color: #3d5f73;
+}
+
+.hero-points {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  color: #35566a;
+}
+
+.hero-points li::before {
+  content: '\2713';
+  color: #1e88ff;
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
